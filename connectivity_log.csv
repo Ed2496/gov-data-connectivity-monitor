@@ -513,3 +513,5 @@ timestamp,site,url,http_code,response_time_s,result,note
 2026-12-17 05:28:45（台北時間）,MOL,https://statfy.mol.gov.tw/statistic_DB.aspx,000,30.002,FAIL,連線逾時（30s 無回應）
 2026-12-17 14:48:42（台北時間）,KCG,https://data.kcg.gov.tw/,000,30.003,FAIL,連線逾時（30s 無回應）
 2026-12-17 14:48:42（台北時間）,MOL,https://statfy.mol.gov.tw/statistic_DB.aspx,000,30.002,FAIL,連線逾時（30s 無回應）
+2026-12-17 21:55:16（台北時間）,KCG,https://data.kcg.gov.tw/,000,30.002,FAIL,連線逾時（30s 無回應）
+2026-12-17 21:55:16（台北時間）,MOL,https://statfy.mol.gov.tw/statistic_DB.aspx,000,30.002,FAIL,連線逾時（30s 無回應）
